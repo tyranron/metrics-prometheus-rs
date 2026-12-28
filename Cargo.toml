@@ -20,7 +20,7 @@ metrics = { version = "0.24", default-features = false }
 metrics-util = { version = "0.20", features = ["registry"], default-features = false }
 prometheus = { version = "0.14", default-features = false }
 sealed = "0.7"
-smallvec = "1.10"
+smallvec = "2.0"
 
 [dev-dependencies]
 metrics-util = { version = "0.20", features = ["layer-filter"], default-features = false }
